@@ -1,0 +1,101 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Company Search | FileSure</title>
+<link rel="icon" href="mark.svg">
+<link rel="stylesheet" href="style.css">
+<link rel="stylesheet" href="theme.css">
+<script>try{document.documentElement.dataset.theme=localStorage.getItem('filesureTheme')||'light'}catch{}</script>
+<script defer src="companies.js"></script>
+<script defer src="search.js"></script>
+<script defer src="preview.js"></script><script defer src="app.js"></script>
+</head>
+<body>
+<header><div class="wrap bar">
+<a class="brand" href="https://www.filesure.in/" aria-label="FileSure home"><img src="mark.svg" alt="">FILESURE</a>
+<div class="actions"><button id="theme"></button><button id="tips" title="Search tips" aria-label="Search tips"><i data-icon="help"></i></button><button id="saved" title="Saved companies" aria-label="Saved companies"><i data-icon="bookmark"></i></button></div>
+</div></header>
+<main>
+<section class="hero">
+<div class="night" aria-hidden="true">
+  <div class="constellation"></div>
+  <svg class="moon" viewBox="0 0 100 100">
+    <defs>
+      <radialGradient id="lunar" cx="32%" cy="24%" r="80%">
+        <stop stop-color="#fffef4"/><stop offset=".62" stop-color="#fff6de"/>
+        <stop offset="1" stop-color="#e5ccfa"/>
+      </radialGradient>
+    </defs>
+    <circle cx="50" cy="50" r="49" fill="url(#lunar)"/>
+    <g fill="#b49ac6" opacity=".23">
+      <circle cx="27" cy="61" r="8"/><circle cx="41" cy="74" r="4"/>
+      <circle cx="72" cy="28" r="6"/><circle cx="62" cy="19" r="3"/>
+      <circle cx="79" cy="43" r="3"/><circle cx="22" cy="45" r="3"/>
+    </g>
+  </svg>
+</div>
+<div class="city-life" aria-hidden="true">
+  <svg class="birds west" viewBox="0 0 64 36">
+    <path d="M3 27q5 0 7 4 2-4 7-4"/>
+    <path d="M20 10q4 0 6 3 2-3 6-3"/>
+    <path d="M42 18q6 0 9 5 3-5 9-5"/>
+  </svg>
+  <svg class="birds east" viewBox="0 0 64 36">
+    <path d="M7 20q5 0 8 4 2-4 8-4"/>
+    <path d="M31 7q4 0 6 3 2-3 6-3"/>
+  </svg>
+  <div class="street">
+    <svg class="car" viewBox="0 0 40 18">
+      <g id="sedan">
+        <path fill="currentColor" d="M1 14V9l4-2 5-6h13l7 6 7 2 2 5z"/>
+        <path fill="#faf4ff" d="m8 7 3-4h5v4zm10 0V3h5l4 4zm16 3h3v2h-3z"/>
+        <g stroke="#9262ac" stroke-width="2" fill="#fff">
+          <circle cx="9" cy="14" r="2.7"/><circle cx="31" cy="14" r="2.7"/>
+        </g>
+      </g>
+    </svg>
+  </div>
+  <div class="street returning"><svg class="car" viewBox="0 0 40 18"><use href="#sedan"/></svg></div>
+</div>
+<h1>Find a <span>company</span></h1>
+<p class="sub">Find companies, explore details and verify records.</p>
+<div class="search-anchor"><div class="search-dock">
+<div class="actions dock-actions"></div>
+<form role="search">
+<i data-icon="search"></i>
+<input id="q" aria-label="Company name, former name or company number" type="search" spellcheck="false" autocomplete="off" placeholder="Search by name, former name or company number" aria-describedby="hint">
+<button type="button" id="clear" aria-label="Clear search" hidden><i data-icon="close"></i></button>
+<button class="primary">Search <kbd>Enter</kbd></button>
+</form>
+<div class="dock-filters"></div>
+</div></div>
+<div id="hint">Search by current name, former name or company number (CIN)</div>
+<div class="popular"><strong>Popular searches:</strong><button>Aarohan</button><button>Bluepeak</button><button>Kaveriya</button><button>Quillon</button><button>Manthan</button></div>
+</section>
+<section class="wrap directory" aria-label="Company directory">
+<div class="results">
+<div class="tools"><h2 aria-live="polite"><span id="heading">All companies</span> <small id="total"></small></h2>
+<div class="filters">
+<div class="picker"><i data-icon="pin"></i><select aria-label="State" id="state"><option value="">All states</option></select><i data-icon="down"></i></div>
+<div class="picker"><i data-icon="status"></i><select aria-label="Status" id="status"><option value="">All statuses</option></select><i data-icon="down"></i></div>
+<div class="picker sorting"><i data-icon="sort"></i><select aria-label="Sort companies" id="sort"><option>Name A–Z</option><option>Name Z–A</option><option>Newest first</option><option>Oldest first</option></select><i data-icon="down"></i></div><button data-action="filters" class="clearAll" hidden>Clear all</button>
+</div></div>
+<div id="applied" hidden></div>
+<div class="panel">
+<div class="grid columns"><span>Company name</span><span title="Company identification number">CIN</span><span>State</span><span>Incorporated</span><span>Status</span></div>
+<div id="list"></div>
+<div class="footer"><label>Rows per page <select id="size"><option>5</option><option>10</option><option>20</option><option>50</option></select></label><div id="pages"></div></div>
+</div>
+</div>
+<aside id="preview" aria-label="Company preview"></aside>
+
+</section>
+</main>
+<main id="profile" hidden></main>
+<dialog aria-labelledby="title"><button id="dismiss" aria-label="Close"><i data-icon="close"></i></button><div id="body"></div></dialog>
+<div id="toast" role="status"></div>
+</body>
+</html>
+

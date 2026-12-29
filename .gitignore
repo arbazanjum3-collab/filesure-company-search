@@ -1,0 +1,6 @@
+/tmp/
+/.vercel/
+**/.env
+**/.env.*
+Thumbs.db
+.DS_Store

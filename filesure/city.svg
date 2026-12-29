@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="400" height="230" viewBox="0 0 400 230">
+<defs>
+<pattern id="w" width="10" height="12" patternUnits="userSpaceOnUse"><path fill="#d4b3e3" d="M2 1h5v7H2z"/></pattern>
+<pattern id="v" width="7" height="7" patternUnits="userSpaceOnUse"><path stroke="#d8bce6" stroke-width="2" d="M2 0v7"/></pattern>
+<pattern id="l" width="9" height="10" patternUnits="userSpaceOnUse"><path stroke="#d0abdf" stroke-width="2" d="M0 2h9"/></pattern>
+<g id="tower" stroke="#c599d8" stroke-linejoin="round">
+<path fill="#ead8f3" d="M-8-125v-17l17-4 13 5v18"/>
+<path fill="#faf5fe" d="M-33 0v-120L8-132V0z"/><path fill="#e8d5f2" d="M8 0v-132l30 11V0z"/>
+<path fill="url(#v)" d="M12 0v-125l22 8V0z"/><path fill="url(#w)" stroke="none" d="M-30 0v-116l35-10V0z"/>
+</g>
+<g id="tree" stroke="#bd94d1"><path fill="#dec4eb" d="M0 0c-20 0-9-34 0-36C9-34 20 0 0 0Z"/><path d="M0 9v-32m0 16-6-7" /></g>
+</defs>
+<g stroke="#e0c9ed" fill="none"><path d="M20 54h65c-1-6-8-9-14-7-5-18-26-15-29 0-7-3-13 1-13 7M231 98h58c-3-5-8-7-14-6-4-15-23-12-26 0-6-1-9 2-10 6M193 56l5 3 5-4m4-9 5 3 5-4"/>
+<path fill="#ecdef6" d="M0 230V86h55v57h30v-25h44v39h60v-46h30v38h24v-18h24v47h26v-20h29v40h28v32Z"/></g>
+<use href="#tower" transform="translate(124 230) scale(1.04 1.25)"/>
+<use href="#tower" transform="translate(18 230) scale(1.23 .83)"/>
+<use href="#tower" transform="translate(205 230) scale(.86 .67)"/>
+<path fill="#f9f2fd" stroke="#c599d8" d="M44 230v-77l48-12 39 12v77"/>
+<path fill="url(#l)" d="M46 230v-72l45-11v83"/>
+<path fill="#dfc4ee" d="M92 230v-88l38 12v76"/>
+<path fill="url(#v)" d="M96 230v-82l31 10v72"/>
+<path fill="#f8effd" stroke="#c599d8" d="M145 230v-54l32-9 23 9v54M246 230v-36h42v36"/>
+<path fill="url(#w)" d="M148 230v-51l29-8v59m71 0v-33h38v33"/>
+<g transform="translate(0 222)"><use href="#tree" x="16"/><use href="#tree" x="134"/><use href="#tree" x="234"/><use href="#tree" x="301"/><use href="#tree" x="325" transform="translate(80 2) scale(.75)"/></g>
+</svg>
